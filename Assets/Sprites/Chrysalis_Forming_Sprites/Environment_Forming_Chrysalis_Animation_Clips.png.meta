@@ -1,0 +1,351 @@
+fileFormatVersion: 2
+guid: 29f898b70ebcaf74688bca179bf30bf3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2778498264017699844
+    second: Environment_Forming_Chrysalis_Animation_Clips_0
+  - first:
+      213: 2789165199480785939
+    second: Environment_Forming_Chrysalis_Animation_Clips_1
+  - first:
+      213: 9082202988037954894
+    second: Environment_Forming_Chrysalis_Animation_Clips_2
+  - first:
+      213: 632012369022668581
+    second: Environment_Forming_Chrysalis_Animation_Clips_3
+  - first:
+      213: -1086438594655957691
+    second: Environment_Forming_Chrysalis_Animation_Clips_4
+  - first:
+      213: 7004965189313710537
+    second: Environment_Forming_Chrysalis_Animation_Clips_5
+  - first:
+      213: 4349244974602156137
+    second: Environment_Forming_Chrysalis_Animation_Clips_6
+  - first:
+      213: 2720560002659277397
+    second: Environment_Forming_Chrysalis_Animation_Clips_7
+  - first:
+      213: 6374573879782222113
+    second: Environment_Forming_Chrysalis_Animation_Clips_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_0
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1369
+        width: 381
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40480d333753f8620800000000000000
+      internalID: 2778498264017699844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_1
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1294
+        width: 335
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c0fe6a8fa15b620800000000000000
+      internalID: 2789165199480785939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_2
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 1166
+        width: 178
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d5eff7f777a0e70800000000000000
+      internalID: 9082202988037954894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_3
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 1138
+        width: 104
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fcf3da6eb55c800800000000000000
+      internalID: 632012369022668581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_4
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 1182
+        width: 108
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54dc147bad13ce0f0800000000000000
+      internalID: -1086438594655957691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_5
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 781
+        width: 139
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9450dc9b2a63160800000000000000
+      internalID: 7004965189313710537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_6
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 802
+        width: 191
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9687058d24f9b5c30800000000000000
+      internalID: 4349244974602156137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_7
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 785
+        width: 181
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a54a488ee51c520800000000000000
+      internalID: 2720560002659277397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Environment_Forming_Chrysalis_Animation_Clips_8
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 137
+        width: 341
+        height: 704
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12927e27b29077850800000000000000
+      internalID: 6374573879782222113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 498a35d227fb7914aa1cd032bd3f657f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Environment_Forming_Chrysalis_Animation_Clips_0: 2778498264017699844
+      Environment_Forming_Chrysalis_Animation_Clips_1: 2789165199480785939
+      Environment_Forming_Chrysalis_Animation_Clips_2: 9082202988037954894
+      Environment_Forming_Chrysalis_Animation_Clips_3: 632012369022668581
+      Environment_Forming_Chrysalis_Animation_Clips_4: -1086438594655957691
+      Environment_Forming_Chrysalis_Animation_Clips_5: 7004965189313710537
+      Environment_Forming_Chrysalis_Animation_Clips_6: 4349244974602156137
+      Environment_Forming_Chrysalis_Animation_Clips_7: 2720560002659277397
+      Environment_Forming_Chrysalis_Animation_Clips_8: 6374573879782222113
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

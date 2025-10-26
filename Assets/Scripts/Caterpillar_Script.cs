@@ -32,9 +32,10 @@ public class Caterpillar_Script : MonoBehaviour
     // variables for growing phase
 
     [SerializeField] private Vector3 startScale = new Vector3(0.05f, 0.05f, 0.05f);
-    [SerializeField] private Vector3 targetScale = new Vector3(0.1f, 0.1f, 0.1f);
+    [SerializeField] private Vector3 targetScale = new Vector3(0.09f, 0.09f, 0.09f);
     [SerializeField] private float growthSpeed = 0.25f;
-    [SerializeField] private float growthIncrement = 0.05f;
+    [SerializeField] private float growthIncrement = 0.04f;
+    [SerializeField] private GameObject chrysalisPrefab;
 
     private bool isGrowing;
     // number of times caterpillar has eaten
@@ -99,11 +100,8 @@ public class Caterpillar_Script : MonoBehaviour
     private void growingStage()
     {
 
-        Debug.Log("goriwng stage is running");
-
         if (isGrowing)
         {
-            Debug.Log("Target scale: " + targetScale);
             // smoothly move toward target size
             transform.localScale = Vector3.Lerp(transform.localScale, targetScale, growthSpeed * Time.deltaTime);
 
@@ -116,6 +114,12 @@ public class Caterpillar_Script : MonoBehaviour
                 {
                     targetScale += Vector3.one * growthIncrement;
                     currentCaterpillarState = CaterpillarState.Walking;
+                } else if (fedCount >= 3)
+                {
+
+                    Instantiate(chrysalisPrefab, transform.position, Quaternion.identity);
+                    Destroy(gameObject);
+
                 }
 
                 isGrowing = false;
@@ -171,7 +175,6 @@ public class Caterpillar_Script : MonoBehaviour
 
             if (hatchTimer <= 0f && !(hasHatched))
             {
-                Debug.Log("Current scale: " + transform.localScale);
                 CaterpillarHatchingStage();
             }
 
@@ -206,6 +209,7 @@ public class Caterpillar_Script : MonoBehaviour
 
             case CaterpillarState.Eating:
                 growingStage();
+
                 break;
 
 
