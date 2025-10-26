@@ -1,3 +1,5 @@
+using System;
+using Unity.Mathematics;
 using UnityEngine;
 
 public enum CaterpillarState{Hatching, Walking, Eating};
@@ -5,12 +7,14 @@ public class Caterpillar_Script : MonoBehaviour
 {
 
     // variables for movement
-    [SerializeField] private Transform pointA;
-    [SerializeField] private Transform pointB;
-    [SerializeField] private float catapillerSpeed;
+    // [SerializeField] private Transform pointA;
+    // [SerializeField] private Transform pointB;
+    [SerializeField] private float caterpillarSpeed = 1.2f;
+    // leaf targetting variables
+    private Transform targetLeaf;
 
-    private float t = 0f;
-    private bool goingForward = true;
+    //  private float t = 0f;
+    // private bool goingForward = true;
 
     // variables for egg hatching
 
@@ -25,30 +29,56 @@ public class Caterpillar_Script : MonoBehaviour
     private bool hasHatched = false;
     private float hatchTimer;
 
+    // variables for growing phase
+
+    [SerializeField] private Vector3 startScale = new Vector3(0.05f, 0.05f, 0.05f);
+    [SerializeField] private Vector3 targetScale = new Vector3(0.1f, 0.1f, 0.1f);
+    [SerializeField] private float growthSpeed = 0.25f;
+    [SerializeField] private float growthIncrement = 0.05f;
+
+    private bool isGrowing;
+    // number of times caterpillar has eaten
+    private int fedCount = 0;
+
     private CaterpillarState currentCaterpillarState;
 
 
-    // catapiller stage code
+    // caterpillar stage code
     private void CaterpillarWalkingStage()
     {
 
-        t += (goingForward ? 1 : -1) * catapillerSpeed * Time.deltaTime;
-        t = Mathf.Clamp01(t);
+        // finding leaf big sad bro
 
-        transform.position = Vector3.Lerp(pointA.position, pointB.position, t);
+        // array of all the leaves that exist!
+        GameObject[] leaves = GameObject.FindGameObjectsWithTag("Leaf");
+        if (leaves.Length == 0)
+        { 
+            Debug.Log("NO LEAF VERY BAD");
+            // return exists the function because no leaves is BAD news
+            return;
+        }
 
-        if (t >= 1f)
+        // basic comparion for loop
+        GameObject closest = null;
+        // big number cause we're trying to compare for the smallest
+        float shortestDist = Mathf.Infinity;
+        Vector3 currentPos = transform.position;
+
+        foreach (GameObject leaf in leaves)
         {
-            goingForward = false;  
-            spriteRenderer.flipX = true;
-        } 
-        if (t <= 0f)
+            float dist = Vector3.Distance(currentPos, leaf.transform.position);
+            if (dist < shortestDist)
+            {
+                shortestDist = dist;
+                closest = leaf;
+            }
+        }
+
+        // is a closest leaf exists, set it's position here!
+        if (closest != null)
         {
-            goingForward = true;
-            spriteRenderer.flipX = false;
-        } 
-
-
+            targetLeaf = closest.transform;
+        }
     }
 
 
@@ -58,8 +88,53 @@ public class Caterpillar_Script : MonoBehaviour
 
         // change sprite to caterpillar
         spriteRenderer.sprite = spr_caterpillar;
+
+        // force the scale back to what you want
+        transform.localScale = startScale;
         currentCaterpillarState = CaterpillarState.Walking;
 
+    }
+
+
+    private void growingStage()
+    {
+
+        Debug.Log("goriwng stage is running");
+
+        if (isGrowing)
+        {
+            Debug.Log("Target scale: " + targetScale);
+            // smoothly move toward target size
+            transform.localScale = Vector3.Lerp(transform.localScale, targetScale, growthSpeed * Time.deltaTime);
+
+            // stops the caterpillar's growth when close enough
+            if (Vector3.Distance(transform.localScale, targetScale) < 0.01f)
+            {
+                fedCount += 1;
+
+                if (fedCount < 3)
+                {
+                    targetScale += Vector3.one * growthIncrement;
+                    currentCaterpillarState = CaterpillarState.Walking;
+                }
+
+                isGrowing = false;
+            }
+        }
+    }
+
+
+ private void OnTriggerEnter2D(Collider2D other)
+    {
+
+
+        if (other.CompareTag("Leaf"))
+        {
+            isGrowing = true;
+            Destroy(other.gameObject);
+            currentCaterpillarState = CaterpillarState.Eating;
+           
+        }
     }
 
 
@@ -67,13 +142,16 @@ public class Caterpillar_Script : MonoBehaviour
     void Start()
     {
 
-        transform.position = pointA.position;
+       // transform.position = pointA.position;
         spriteRenderer = GetComponent<SpriteRenderer>();
         currentCaterpillarState = CaterpillarState.Hatching;
 
         // hatching code
-        spriteRenderer.sprite =spr_egg;
+        spriteRenderer.sprite = spr_egg;
         hatchTimer = hatchTime;
+
+        // growing phase
+        transform.localScale = startScale;
 
     }
 
@@ -93,13 +171,41 @@ public class Caterpillar_Script : MonoBehaviour
 
             if (hatchTimer <= 0f && !(hasHatched))
             {
+                Debug.Log("Current scale: " + transform.localScale);
                 CaterpillarHatchingStage();
             }
 
                 break;
 
             case CaterpillarState.Walking:
-                CaterpillarWalkingStage();
+
+                // If no target leaf, find one
+                if (targetLeaf == null)
+                {
+                    CaterpillarWalkingStage();
+                }
+
+                
+            
+                if(targetLeaf != null)
+                {
+                    
+                    // Flip sprite based on direction
+                    if (spriteRenderer != null)
+                    spriteRenderer.flipX = (targetLeaf.position.x < transform.position.x);
+
+
+                    transform.position = Vector3.MoveTowards(
+                    transform.position,
+                    targetLeaf.position,
+                    caterpillarSpeed * Time.deltaTime);
+
+                }
+                break;
+
+
+            case CaterpillarState.Eating:
+                growingStage();
                 break;
 
 
