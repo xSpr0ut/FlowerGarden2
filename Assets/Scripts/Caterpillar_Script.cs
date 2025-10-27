@@ -135,7 +135,7 @@ public class Caterpillar_Script : MonoBehaviour
         if (other.CompareTag("Leaf"))
         {
             isGrowing = true;
-            Destroy(other.gameObject);
+            other.gameObject.SetActive(false);
             currentCaterpillarState = CaterpillarState.Eating;
            
         }

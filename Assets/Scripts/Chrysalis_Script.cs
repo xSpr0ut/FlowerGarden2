@@ -19,7 +19,7 @@ public class Chrysalis_Script : MonoBehaviour
     private bool breakOutAnimation = false;
 
     [SerializeField] private Sprite spr_chrysalis;
-
+    [SerializeField] private GameObject butterflyPrefab;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -67,6 +67,7 @@ public class Chrysalis_Script : MonoBehaviour
 
         if (myAnimator.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1f)
         {
+            Instantiate(butterflyPrefab, transform.position, Quaternion.identity);
             Destroy(gameObject);
         }
 
