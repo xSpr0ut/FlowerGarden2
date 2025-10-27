@@ -9,7 +9,7 @@ public class Caterpillar_Script : MonoBehaviour
     // variables for movement
     // [SerializeField] private Transform pointA;
     // [SerializeField] private Transform pointB;
-    [SerializeField] private float caterpillarSpeed = 1.2f;
+    [SerializeField] private float caterpillarSpeed = 0.4f;
     // leaf targetting variables
     private Transform targetLeaf;
 
@@ -23,7 +23,7 @@ public class Caterpillar_Script : MonoBehaviour
     [SerializeField] private Sprite spr_caterpillar;
 
     [Header("Settings")]
-    [SerializeField] private float hatchTime = 5f;
+    [SerializeField] private float hatchTime = 8f;
 
     private SpriteRenderer spriteRenderer;
     private bool hasHatched = false;

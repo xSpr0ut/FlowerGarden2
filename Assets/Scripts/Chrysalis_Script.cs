@@ -6,7 +6,7 @@ public class Chrysalis_Script : MonoBehaviour
 {
 
     private ChrysalisState currentState;
-    private float formingDuration = 2f;
+    private float formingDuration = 8f;
   //  private float waitingDuration = 5f;
    // private float breakingDuration = 2f;
     // private Animation ani;

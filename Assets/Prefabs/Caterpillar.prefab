@@ -102,10 +102,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1836dd93dcbf6ef4297b4c22a1e7eab3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  caterpillarSpeed: 1.2
+  caterpillarSpeed: 0.4
   spr_egg: {fileID: -5428964012624120007, guid: 45de160b4a4487044bc4b716d5fc7d5f, type: 3}
   spr_caterpillar: {fileID: 5435850571422002320, guid: 63fcf5b2e64398b4fb08c9fd72a2c96b, type: 3}
-  hatchTime: 5
+  hatchTime: 8
   startScale: {x: 0.05, y: 0.05, z: 0.05}
   targetScale: {x: 0.09, y: 0.09, z: 0.09}
   growthSpeed: 0.25
