@@ -4,7 +4,7 @@ using System.Collections;
 public class Pollen_Script : MonoBehaviour
 {
 
-    [SerializeField] private float respawnTime = 7f; // seconds before leaf comes back
+    [SerializeField] private float respawnTime = 9f; // seconds before leaf comes back
 
     private SpriteRenderer sr;
     private Collider2D col;

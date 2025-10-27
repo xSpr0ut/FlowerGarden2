@@ -12,7 +12,7 @@ public class Butterfly_Script : MonoBehaviour
     private ButterflyState currentButterflyState;
     private int pollenCollected = 0;
     // how many pollens to eat before giving birth
-    private int maxPollen = 7;
+    private int maxPollen = 8;
 
     // eating code
     private float shakeAmount = 0.1f; // how much it shakes
