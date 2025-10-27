@@ -16,27 +16,37 @@ public class Pollen_Script : MonoBehaviour
 
     }
 
+    /*
+    private void OnDisable()
+    {
+        StartCoroutine(RespawnPollen());
+    }
+    */
+    
     private void OnTriggerEnter2D(Collider2D other)
     {
 
         if (other.CompareTag("Butterfly"))
         {
 
-            sr.enabled = false;
-            col.enabled = false;
+          //  sr.enabled = false;
+          //  col.enabled = false;
 
-            StartCoroutine(RespawnPollen());
+            CoroutineScript.Instance.StartCoroutine(RespawnPollen());
         }
 
     }
+    
 
     private IEnumerator RespawnPollen()
     {
         yield return new WaitForSeconds(respawnTime);
 
         // Reactivate the leaf
-        sr.enabled = true;
-        col.enabled = true;
+        //sr.enabled = true;
+        //col.enabled = true;
+        gameObject.SetActive(true);
+
     }
 
 

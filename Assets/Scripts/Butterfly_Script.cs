@@ -120,7 +120,7 @@ public class Butterfly_Script : MonoBehaviour
         if (other.CompareTag("Pollen"))
         {
             pollenCollected++;
-           // other.gameObject.SetActive(false);
+            other.gameObject.SetActive(false);
             targetPollen = null;
             currentButterflyState = ButterflyState.Eating;
 
