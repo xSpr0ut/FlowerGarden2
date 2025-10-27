@@ -12,7 +12,7 @@ public class Butterfly_Script : MonoBehaviour
     private ButterflyState currentButterflyState;
     private int pollenCollected = 0;
     // how many pollens to eat before giving birth
-    private int maxPollen = 2;
+    private int maxPollen = 7;
 
     // eating code
     private float shakeAmount = 0.1f; // how much it shakes
@@ -51,6 +51,12 @@ public class Butterfly_Script : MonoBehaviour
 
         foreach (GameObject pollen in pollens)
         {
+
+            if (!pollen.activeInHierarchy)
+            {
+                continue;
+            }
+
             float dist = Vector3.Distance(currentPos, pollen.transform.position);
             if (dist < shortestDist)
             {
@@ -114,7 +120,7 @@ public class Butterfly_Script : MonoBehaviour
         if (other.CompareTag("Pollen"))
         {
             pollenCollected++;
-            other.gameObject.SetActive(false);
+           // other.gameObject.SetActive(false);
             targetPollen = null;
             currentButterflyState = ButterflyState.Eating;
 
@@ -168,7 +174,7 @@ public class Butterfly_Script : MonoBehaviour
 
             case ButterflyState.Flying:
 
-                if (targetPollen == null)
+                if (targetPollen == null || !targetPollen.gameObject.activeInHierarchy)
                 {
                     ButterflyFlyingStage();
                 }

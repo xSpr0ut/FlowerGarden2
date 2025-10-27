@@ -136,6 +136,7 @@ public class Caterpillar_Script : MonoBehaviour
         {
             isGrowing = true;
             other.gameObject.SetActive(false);
+            targetLeaf = null;
             currentCaterpillarState = CaterpillarState.Eating;
            
         }

@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 4730009939367133461}
   m_Layer: 0
   m_Name: Butterfly
-  m_TagString: Untagged
+  m_TagString: Butterfly
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -78,7 +78,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_Sprite: {fileID: 1954985505440954594, guid: 1fd3ef633d433d642b88e32ea4c97def, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -103,8 +103,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   butterflySpeed: 1.7
-  flashColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
-  flashDuration: 0.25
+  caterpillarPrefab: {fileID: 1644305867092428703, guid: 3f2771d0fb769cb4492a17e08ff17964, type: 3}
 --- !u!60 &3520505401419586218
 PolygonCollider2D:
   m_ObjectHideFlags: 0

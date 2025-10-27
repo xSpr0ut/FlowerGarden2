@@ -77,7 +77,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: -6909374715933077528, guid: 20a55b05a810bdc40b61f5062c48cc0f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -124,3 +124,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   spr_chrysalis: {fileID: -6909374715933077528, guid: 20a55b05a810bdc40b61f5062c48cc0f, type: 3}
+  butterflyPrefab: {fileID: 9111889983558423820, guid: c000ae66df39525479acc3a7ffaf80dd, type: 3}
